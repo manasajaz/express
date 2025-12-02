@@ -89,7 +89,7 @@
             </div>
         </div>
     </section> -->
-    <section class="excep-service">
+    <!-- <section class="excep-service">
         <div class="container">
             <div class="row">
                 <div class="col-md-3">
@@ -142,7 +142,7 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
     <section class="exceptional" data-aos="fade-up" data-aos-duration="9000">
         <div class="container">
             <div class="row">
