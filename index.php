@@ -50,7 +50,7 @@
             </div>
         </section>
     </div>
-    <section class="headercontactform">
+    <!-- <section class="headercontactform">
         <div class="container">
             <div class="row">
                 <div class="col-md-8 offset-2">
@@ -88,7 +88,7 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
     <section class="excep-service">
         <div class="container">
             <div class="row">
